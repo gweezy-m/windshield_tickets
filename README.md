@@ -1,5 +1,9 @@
 # Windshield Tickets
 
+![Windshield Tickets](docs/preview.png)
+
+> New release: checked with offline logic tests, not yet tested on a live server. Bug reports are welcome in Issues.
+
 Parking tickets that officers leave **on the windshield**. The owner walks back to the car, sees the paper, gets in, and finds the fine. Pay it with `/tickets` before it is late, or it doubles.
 
 - ESX, QBCore, Qbox (auto-detected) and Standalone
